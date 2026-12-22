@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
@@ -232,8 +232,4 @@ tr:last-child td{border:0}
       body: JSON.stringify({ phone, amount }),
     });
     const data = await res.json();
-    if (data.ResponseCode === '0') {
-      alert('Check your phone and enter your M-Pesa PIN.');
-    } else {
-      alert('Something went wrong. Try again.');
-
+    if (data
